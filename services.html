@@ -1,0 +1,428 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Services | Execu-Care Carpet Cleaning — TX</title>
+<meta name="description" content="Carpet cleaning, upholstery cleaning, floor stripping & waxing, pet odor removal, hardwood polish, and 24-hour emergency flood service in TX.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Libre+Franklin:wght@400;500;600;700;800;900&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --navy:#0E2A3B; --navy-deep:#0A1F2C; --teal:#12776D; --teal-light:#1A9587;
+    --aqua-tint:#E7F4F0; --amber:#F0A63A; --amber-deep:#D98A1E; --paper:#FCFCFA;
+    --ink:#16242C; --ink-soft:#4C5B63; --line:#DDE6E4; --white:#FFFFFF;
+    --radius:14px; --shadow:0 20px 40px -20px rgba(14,42,59,0.25);
+  }
+  *{box-sizing:border-box;}
+  html{scroll-behavior:smooth;}
+  body{ margin:0; font-family:'Inter',-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif; background:var(--paper); color:var(--ink); line-height:1.6; -webkit-font-smoothing:antialiased; }
+  h1,h2,h3,h4{ font-family:'Libre Franklin',sans-serif; color:var(--navy); margin:0 0 0.5em; line-height:1.08; letter-spacing:-0.01em; }
+  .mono{ font-family:'IBM Plex Mono',monospace; letter-spacing:0.04em; text-transform:uppercase; }
+  img{max-width:100%;display:block;}
+  a{color:inherit;text-decoration:none;}
+  .wrap{max-width:1180px;margin:0 auto;padding:0 28px;}
+  section{padding:96px 0;}
+  @media(max-width:768px){ section{padding:64px 0;} }
+  @media (prefers-reduced-motion: reduce){ *{animation-duration:0.001ms !important; transition-duration:0.001ms !important;} }
+
+  header{ position:sticky; top:0; z-index:100; background:rgba(252,252,250,0.92); backdrop-filter:blur(10px); border-bottom:1px solid transparent; transition:border-color .3s ease, box-shadow .3s ease; }
+  header.scrolled{ border-color:var(--line); box-shadow:0 4px 24px -12px rgba(14,42,59,0.15); }
+  .nav{ display:flex; align-items:center; justify-content:space-between; padding:16px 28px; max-width:1180px; margin:0 auto; }
+  .brand{ display:flex; align-items:center; gap:10px; font-family:'Libre Franklin',sans-serif; font-weight:800; font-size:1.25rem; color:var(--navy); }
+  .brand .mark{ width:38px;height:38px;border-radius:9px; background:linear-gradient(135deg,var(--teal),var(--navy)); display:flex;align-items:center;justify-content:center; color:#fff; font-weight:900; font-size:1.1rem; }
+  .brand small{ display:block; font-family:'IBM Plex Mono',monospace; font-size:0.6rem; font-weight:500; color:var(--ink-soft); letter-spacing:0.08em; text-transform:uppercase; }
+  nav.links{ display:flex; gap:32px; }
+  nav.links a{ font-size:0.94rem; font-weight:600; color:var(--ink-soft); transition:color .2s; }
+  nav.links a:hover{ color:var(--teal); }
+  nav.links a.active{ color:var(--teal); }
+  .nav-cta{ display:flex; align-items:center; gap:16px; }
+  .phone-pill{ display:flex; align-items:center; gap:8px; font-family:'IBM Plex Mono',monospace; font-weight:600; font-size:0.95rem; color:var(--navy); }
+  .btn{ display:inline-flex; align-items:center; justify-content:center; gap:8px; padding:13px 26px; border-radius:999px; font-weight:700; font-size:0.95rem; cursor:pointer; border:2px solid transparent; transition:transform .2s ease, box-shadow .2s ease, background .2s ease; }
+  .btn:hover{ transform:translateY(-2px); }
+  .btn:focus-visible{ outline:3px solid var(--amber); outline-offset:2px; }
+  .btn-primary{ background:var(--teal); color:#fff; box-shadow:0 10px 24px -10px rgba(18,119,109,0.6); }
+  .btn-primary:hover{ background:var(--teal-light); }
+  .btn-ghost{ background:transparent; border-color:var(--navy); color:var(--navy); }
+  .btn-ghost:hover{ background:var(--navy); color:#fff; }
+  .menu-toggle{ display:none; background:none; border:none; cursor:pointer; padding:6px; }
+  .menu-toggle span{ display:block; width:24px; height:2px; background:var(--navy); margin:5px 0; }
+  @media(max-width:900px){ nav.links{ display:none; } .phone-pill{ display:none; } .menu-toggle{ display:block; } }
+
+  .page-hero{ padding:64px 0 20px; }
+  .eyebrow{ display:inline-flex; align-items:center; gap:8px; font-family:'IBM Plex Mono',monospace; font-size:0.72rem; font-weight:600; color:var(--teal); background:var(--aqua-tint); border:1px solid #cdeae3; padding:6px 14px; border-radius:999px; text-transform:uppercase; letter-spacing:0.08em; margin-bottom:22px; }
+  .page-hero h1{ font-size:clamp(2.1rem,4vw,3.2rem); font-weight:900; max-width:24ch; }
+  .page-hero p.lead{ font-size:1.1rem; color:var(--ink-soft); max-width:56ch; margin:20px 0 0; }
+  .breadcrumb{ font-family:'IBM Plex Mono',monospace; font-size:0.78rem; color:var(--ink-soft); margin-bottom:20px; }
+  .breadcrumb a{ color:var(--teal); font-weight:600; }
+  .hero-ctas{ display:flex; gap:14px; flex-wrap:wrap; margin-top:32px; }
+
+  /* jump nav */
+  .jumpnav{ position:sticky; top:73px; z-index:50; background:var(--paper); border-bottom:1px solid var(--line); }
+  .jumpnav .wrap{ display:flex; gap:24px; overflow-x:auto; padding-top:14px; padding-bottom:14px; }
+  .jumpnav a{ font-family:'IBM Plex Mono',monospace; font-size:0.76rem; text-transform:uppercase; letter-spacing:0.05em; color:var(--ink-soft); font-weight:600; white-space:nowrap; padding:6px 12px; border-radius:999px; transition:all .2s; }
+  .jumpnav a:hover{ color:var(--teal); background:var(--aqua-tint); }
+
+  /* service detail blocks */
+  .svc-block{ display:grid; grid-template-columns:1fr 1fr; gap:56px; align-items:center; scroll-margin-top:150px; }
+  .svc-block:not(:last-child){ margin-bottom:88px; }
+  .svc-block.rev{ direction:rtl; }
+  .svc-block.rev > *{ direction:ltr; }
+  @media(max-width:900px){ .svc-block{ grid-template-columns:1fr; direction:ltr !important; } .svc-block > *{direction:ltr;} }
+  .svc-block img{ border-radius:20px; box-shadow:var(--shadow); width:100%; aspect-ratio:4/3.2; object-fit:cover; }
+  .svc-num{ font-family:'IBM Plex Mono',monospace; color:var(--teal); font-weight:700; font-size:0.85rem; margin-bottom:10px; display:block; }
+  .svc-block h2{ font-size:clamp(1.7rem,2.8vw,2.2rem); font-weight:800; }
+  .svc-block p{ color:var(--ink-soft); margin-bottom:18px; }
+  .svc-list{ list-style:none; padding:0; margin:0 0 24px; display:flex; flex-direction:column; gap:10px; }
+  .svc-list li{ display:flex; align-items:flex-start; gap:10px; font-size:0.95rem; color:var(--ink); }
+  .svc-list svg{ flex-shrink:0; margin-top:2px; color:var(--teal); }
+  .svc-price{ display:inline-flex; align-items:baseline; gap:8px; background:var(--aqua-tint); padding:10px 18px; border-radius:12px; margin-bottom:20px; }
+  .svc-price .amt{ font-family:'Libre Franklin',sans-serif; font-weight:900; font-size:1.3rem; color:var(--navy); }
+  .svc-price .desc{ font-size:0.82rem; color:var(--ink-soft); font-weight:600; }
+
+  .deal{ background:linear-gradient(120deg,var(--amber) 0%, var(--amber-deep) 100%); border-radius:22px; padding:44px 40px; color:var(--navy-deep); display:flex; justify-content:space-between; align-items:center; gap:30px; flex-wrap:wrap; }
+  .deal h3{ font-size:1.6rem; margin-bottom:8px; color:var(--navy-deep); }
+  .deal p{ margin:0; max-width:46ch; font-weight:500; }
+  .deal .price-tags{ display:flex; gap:16px; flex-wrap:wrap; }
+  .price-tag{ background:rgba(255,255,255,0.55); border-radius:12px; padding:12px 18px; text-align:center; min-width:140px; }
+  .price-tag .amt{ font-family:'Libre Franklin',sans-serif; font-weight:900; font-size:1.5rem; }
+  .price-tag .desc{ font-size:0.78rem; font-weight:600; }
+
+  .section-head{ max-width:640px; margin-bottom:52px; }
+  .section-head h2{ font-size:clamp(1.9rem,3vw,2.6rem); font-weight:800; }
+  .section-head p{ color:var(--ink-soft); font-size:1.05rem; margin-top:14px; }
+  /* Featured tiles above jump nav */
+  .cards-grid{ display:grid; grid-template-columns:repeat(4,1fr); gap:24px; margin:12px 0 36px; }
+  .svc-tile{ background:#fff; border-radius:12px; overflow:hidden; display:flex; flex-direction:column; box-shadow:var(--shadow); border:1px solid var(--line); }
+  .svc-tile img{ width:100%; height:160px; object-fit:cover; display:block; }
+  .svc-tile .tile-body{ padding:18px; display:flex; flex-direction:column; gap:12px; flex:1; }
+  .svc-tile h3{ margin:0; font-size:1.05rem; color:var(--navy); }
+  .svc-tile p{ margin:0; color:var(--ink-soft); font-size:0.95rem; }
+  .svc-tile .tile-cta{ margin-top:auto; }
+  @media(max-width:900px){ .cards-grid{ grid-template-columns:repeat(2,1fr); } }
+  @media(max-width:560px){ .cards-grid{ grid-template-columns:1fr; } .svc-tile img{ height:200px; } }
+  .faq{ display:flex; flex-direction:column; gap:14px; max-width:800px; }
+  .faq-item{ background:#fff; border:1px solid var(--line); border-radius:var(--radius); padding:22px 26px; }
+  .faq-item summary{ cursor:pointer; font-weight:700; color:var(--navy); list-style:none; display:flex; justify-content:space-between; align-items:center; gap:12px; }
+  .faq-item summary::-webkit-details-marker{ display:none; }
+  .faq-item summary .plus{ font-family:'IBM Plex Mono',monospace; color:var(--teal); font-size:1.2rem; transition:transform .2s; }
+  .faq-item[open] summary .plus{ transform:rotate(45deg); }
+  .faq-item p{ color:var(--ink-soft); margin:14px 0 0; font-size:0.94rem; }
+
+  .cta-band{ background:linear-gradient(120deg,var(--amber) 0%, var(--amber-deep) 100%); border-radius:22px; padding:44px 40px; color:var(--navy-deep); display:flex; justify-content:space-between; align-items:center; gap:30px; flex-wrap:wrap; }
+  .cta-band h3{ font-size:1.6rem; margin-bottom:8px; color:var(--navy-deep); }
+  .cta-band p{ margin:0; max-width:46ch; font-weight:500; }
+
+  footer{ background:var(--navy-deep); color:#B9C7CC; padding:56px 0 28px; }
+  .foot-grid{ display:grid; grid-template-columns:1.4fr 1fr 1fr; gap:40px; margin-bottom:40px; }
+  @media(max-width:700px){ .foot-grid{ grid-template-columns:1fr; } }
+  footer h4{ color:#fff; font-size:0.95rem; margin-bottom:14px; }
+  footer a{ color:#B9C7CC; display:block; padding:5px 0; font-size:0.92rem; transition:color .2s; }
+  footer a:hover{ color:var(--amber); }
+  .foot-bottom{ border-top:1px solid rgba(255,255,255,0.1); padding-top:22px; display:flex; justify-content:space-between; flex-wrap:wrap; gap:10px; font-size:0.82rem; }
+
+  .reveal{ opacity:0; transform:translateY(18px); transition:opacity .7s ease, transform .7s ease; }
+  .reveal.in{ opacity:1; transform:none; }
+</style>
+</head>
+<body>
+
+<header id="site-header">
+  <div class="nav">
+    <a href="index.html" class="brand">
+      <span class="mark">EC</span>
+      <span>Execu-Care<small>Carpet &amp; Floor Care · TX</small></span>
+    </a>
+    <nav class="links">
+      <a href="services.html" class="active">Services</a>
+      <a href="about.html">About</a>
+      <a href="gallery.html">Gallery</a>
+      <a href="index.html#reviews">Reviews</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+    <div class="nav-cta">
+      <a class="phone-pill" href="tel:9726817751">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none"><path d="M6.6 10.8c1.4 2.8 3.8 5.1 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.5.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1C10.6 21 3 13.4 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.2.2 2.4.6 3.5.1.4 0 .8-.2 1L6.6 10.8z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg>
+        (972) 681-7751
+      </a>
+      <a class="btn btn-primary" href="tel:9726817751">Get a Free Quote</a>
+    </div>
+    <button class="menu-toggle" aria-label="Open menu" id="menuToggle"><span></span><span></span><span></span></button>
+  </div>
+</header>
+
+<main>
+  <section class="page-hero">
+    <div class="wrap">
+      <div class="breadcrumb"><a href="index.html">Home</a> / Services</div>
+      <span class="eyebrow">● Full Service List</span>
+      <h1>Every surface, cleaned the same careful way.</h1>
+      <p class="lead">From single-room carpet cleaning to full commercial floor restoration, here's exactly what Execu-Care does — and how each service works.</p>
+      <div class="hero-ctas">
+        <a class="btn btn-primary" href="tel:9726817751">Call (972) 681-7751</a>
+        <a class="btn btn-ghost" href="contact.html">Request a Free Quote</a>
+      </div>
+    </div>
+  </section>
+
+  <section aria-label="Featured services" style="padding-top:20px;">
+    <div class="wrap">
+      <div class="cards-grid reveal">
+        <article class="svc-tile">
+          <img src="img/photo-1767180276982-302e613e6865_w1200" alt="Upholstery Cleaning">
+          <div class="tile-body">
+            <div>
+              <h3>Upholstery Cleaning</h3>
+              <p>Elevate the look and feel of your furniture with targeted upholstery cleaning for sofas, chairs, and sectionals.</p>
+            </div>
+            <div class="tile-cta"><a class="btn btn-ghost" href="#upholstery">Learn more</a></div>
+          </div>
+        </article>
+        <article class="svc-tile">
+          <img src="img/floor-cleaning.webp" alt="Floor Cleaning">
+          <div class="tile-body">
+            <div>
+              <h3>Floor Cleaning</h3>
+              <p>Hardwood, tile, and commercial floors — professional cleaning and polishing that restores shine and safety.</p>
+            </div>
+            <div class="tile-cta"><a class="btn btn-ghost" href="#floors">Learn more</a></div>
+          </div>
+        </article>
+        <article class="svc-tile">
+          <img src="img/photo-1527515637462-cff94eecc1ac_w1200" alt="Carpet Cleaning">
+          <div class="tile-body">
+            <div>
+              <h3>Carpet Cleaning</h3>
+              <p>Deep hot-water extraction removes dirt, allergens, and stubborn stains — safe for homes and businesses.</p>
+            </div>
+            <div class="tile-cta"><a class="btn btn-ghost" href="#carpet">Learn more</a></div>
+          </div>
+        </article>
+        <article class="svc-tile">
+          <img src="img/photo-1616450088319-ff2ea6e7cc68_w1200" alt="Janitorial Services">
+          <div class="tile-body">
+            <div>
+              <h3>Janitorial Services</h3>
+              <p>Flexible janitorial and commercial cleaning plans — daily, weekly, or custom schedules for businesses.</p>
+            </div>
+            <div class="tile-cta"><a class="btn btn-ghost" href="contact.html">Get a Quote</a></div>
+          </article>
+      </div>
+    </div>
+  </section>
+
+  <nav class="jumpnav">
+    <div class="wrap">
+      <a href="#carpet">Carpet</a>
+      <a href="#upholstery">Upholstery</a>
+      <a href="#floors">Floor Stripping</a>
+      <a href="#pet">Pet Odor</a>
+      <a href="#hardwood">Hardwood &amp; Marble</a>
+      <a href="#flood">Emergency Flood</a>
+    </div>
+  </nav>
+
+  <section>
+    <div class="wrap">
+
+      <div id="carpet" class="svc-block reveal">
+        <img src="img/photo-1527515637462-cff94eecc1ac_w1200" alt="Freshly cleaned carpet after service">
+        <div>
+          <span class="svc-num">01 / Carpet Cleaning</span>
+          <h2>Deep hot-water extraction that actually lifts dirt out.</h2>
+          <p>We use hospital-grade hot-water extraction to pull dirt, allergens, and set-in stains out of the fiber — not just off the surface. Safe for kids, pets, and every carpet type.</p>
+          <ul class="svc-list">
+            <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none"><path d="M5 13l4 4L19 7" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>Pre-treatment for high-traffic areas &amp; stains</li>
+            <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none"><path d="M5 13l4 4L19 7" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>Hot-water extraction with fast dry times</li>
+            <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none"><path d="M5 13l4 4L19 7" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>Residential &amp; commercial, any square footage</li>
+          </ul>
+          <div class="svc-price"><span class="amt">From $99</span><span class="desc">3 rooms + hallway</span></div>
+          <div><a class="btn btn-primary" href="tel:9726817751">Book Carpet Cleaning</a></div>
+        </div>
+      </div>
+
+      <div id="upholstery" class="svc-block rev reveal">
+        <img src="img/photo-1767180276982-302e613e6865_w1200" alt="Close-up of clean soft white fabric texture">
+        <div>
+          <span class="svc-num">02 / Upholstery Cleaning</span>
+          <h2>Sofas and chairs refreshed without soaking the cushions.</h2>
+          <p>We match the cleaning method to your fabric type, so you get a deep clean without over-wetting, shrinking, or discoloring delicate upholstery.</p>
+          <ul class="svc-list">
+            <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none"><path d="M5 13l4 4L19 7" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>Fabric-safe solutions for every upholstery type</li>
+            <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none"><path d="M5 13l4 4L19 7" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>Odor removal, not just masking</li>
+            <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none"><path d="M5 13l4 4L19 7" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>Sofas, loveseats, chairs &amp; sectionals</li>
+          </ul>
+          <div class="svc-price"><span class="amt">$149.99</span><span class="desc">Sofa, loveseat &amp; chair</span></div>
+          <div><a class="btn btn-primary" href="tel:9726817751">Book Upholstery Cleaning</a></div>
+        </div>
+      </div>
+
+      <div id="floors" class="svc-block reveal">
+        <img src="img/photo-1508921912186-1d1a45ebb3c1_w1200" alt="Freshly stripped and waxed floor">
+        <div>
+          <span class="svc-num">03 / Floor Stripping &amp; Waxing</span>
+          <h2>Old finish stripped, rebuilt with an even, durable shine.</h2>
+          <p>Commercial and residential floors get a full strip-and-wax cycle — removing built-up old finish and laying down fresh coats that hold up to daily traffic.</p>
+          <ul class="svc-list">
+            <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none"><path d="M5 13l4 4L19 7" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>Full strip of old wax &amp; finish buildup</li>
+            <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none"><path d="M5 13l4 4L19 7" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>Multi-coat rebuild for lasting shine</li>
+            <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none"><path d="M5 13l4 4L19 7" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>Ideal for offices, retail &amp; commercial spaces</li>
+          </ul>
+          <div><a class="btn btn-primary" href="tel:9726817751">Get a Floor Care Quote</a></div>
+        </div>
+      </div>
+
+      <div id="pet" class="svc-block rev reveal">
+        <img src="img/photo-1527515637462-cff94eecc1ac_w1200" alt="Clean carpet in a home with pets">
+        <div>
+          <span class="svc-num">04 / Pet Odor &amp; Stain Removal</span>
+          <h2>Enzyme treatment that kills odor at the source.</h2>
+          <p>Instead of masking pet odor with fragrance, our enzyme-based treatment breaks down the source of the smell — safe for pets, kids, and everyone in between.</p>
+          <ul class="svc-list">
+            <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none"><path d="M5 13l4 4L19 7" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>Enzyme treatment breaks down odor-causing bacteria</li>
+            <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none"><path d="M5 13l4 4L19 7" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>Safe for pets and kids once dry</li>
+            <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none"><path d="M5 13l4 4L19 7" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>Works on carpet, upholstery &amp; pad</li>
+          </ul>
+          <div><a class="btn btn-primary" href="tel:9726817751">Book Pet Odor Treatment</a></div>
+        </div>
+      </div>
+
+      <div id="hardwood" class="svc-block reveal">
+        <img src="img/photo-1508921912186-1d1a45ebb3c1_w1200" alt="Polished hardwood and clean living room floor">
+        <div>
+          <span class="svc-num">05 / Hardwood &amp; Marble Polish</span>
+          <h2>Restoring shine without dulling chemicals or excess water.</h2>
+          <p>We bring back the natural luster of hardwood, marble, and tile floors using low-moisture methods that protect the surface instead of damaging it.</p>
+          <ul class="svc-list">
+            <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none"><path d="M5 13l4 4L19 7" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>Low-moisture polishing, safe for wood &amp; stone</li>
+            <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none"><path d="M5 13l4 4L19 7" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>Restores shine without dulling the finish</li>
+            <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none"><path d="M5 13l4 4L19 7" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>Hardwood, marble &amp; tile</li>
+          </ul>
+          <div><a class="btn btn-primary" href="tel:9726817751">Get a Polish Quote</a></div>
+        </div>
+      </div>
+
+      <div id="flood" class="svc-block rev reveal">
+        <img src="img/photo-1527515637462-cff94eecc1ac_w1200" alt="Technician performing emergency water extraction">
+        <div>
+          <span class="svc-num">06 / Emergency Flood Service</span>
+          <h2>Water damage doesn't wait — neither do we.</h2>
+          <p>Burst pipe, storm damage, or an appliance leak — our crew responds around the clock with rapid extraction and drying to minimize damage.</p>
+          <ul class="svc-list">
+            <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none"><path d="M5 13l4 4L19 7" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>24-hour emergency response, 7 days a week</li>
+            <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none"><path d="M5 13l4 4L19 7" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>Rapid water extraction &amp; structural drying</li>
+            <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none"><path d="M5 13l4 4L19 7" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>Residential &amp; commercial properties</li>
+          </ul>
+          <div><a class="btn btn-primary" href="tel:9726817751">Call Now — Emergency Line</a></div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <section style="padding-top:0;">
+    <div class="wrap">
+      <div class="deal reveal">
+        <div>
+          <h3>This month's cleaning special</h3>
+          <p>Two ways to save on upholstery &amp; carpet cleaning — mention this page when you call to lock in the rate.</p>
+        </div>
+        <div class="price-tags">
+          <div class="price-tag"><div class="amt">$149.99</div><div class="desc">Sofa, loveseat &amp; chair cleaning</div></div>
+          <div class="price-tag"><div class="amt">$99</div><div class="desc">3 rooms + hallway carpet cleaning</div></div>
+        </div>
+        <a class="btn" style="background:var(--navy-deep); color:#fff;" href="tel:9726817751">Claim This Rate</a>
+      </div>
+    </div>
+  </section>
+
+  <section style="background:var(--aqua-tint);">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <span class="eyebrow">Common Questions</span>
+        <h2>Answers before you call.</h2>
+      </div>
+      <div class="faq reveal">
+        <details class="faq-item">
+          <summary>How long does carpet take to dry after cleaning?<span class="plus">+</span></summary>
+          <p>Most carpets are dry to the touch within 4–8 hours with our hot-water extraction method, faster with good airflow or fans running.</p>
+        </details>
+        <details class="faq-item">
+          <summary>Do you move furniture before cleaning?<span class="plus">+</span></summary>
+          <p>We move light and standard furniture as part of the service. Let us know ahead of time about anything especially heavy or fragile.</p>
+        </details>
+        <details class="faq-item">
+          <summary>Is your emergency flood service really 24/7?<span class="plus">+</span></summary>
+          <p>Yes — call any hour, any day, and we'll get a technician dispatched for water extraction and drying.</p>
+        </details>
+        <details class="faq-item">
+          <summary>Do you serve businesses as well as homes?<span class="plus">+</span></summary>
+          <p>Absolutely. We handle everything from single offices to large commercial floor stripping and waxing contracts.</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section style="padding-top:0;">
+    <div class="wrap">
+      <div class="cta-band reveal">
+        <div>
+          <h3>Not sure which service you need?</h3>
+          <p>Call us and describe what you're dealing with — we'll point you to the right fix.</p>
+        </div>
+        <a class="btn" style="background:var(--navy-deep); color:#fff;" href="tel:9726817751">Call (972) 681-7751</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <div class="brand" style="color:#fff; margin-bottom:14px;">
+          <span class="mark">EC</span><span>Execu-Care</span>
+        </div>
+        <p style="max-width:34ch; font-size:0.9rem;">Family-owned carpet, upholstery, and floor care serving TX and the surrounding metro for over 30 years.</p>
+      </div>
+      <div>
+        <h4>Services</h4>
+        <a href="services.html#carpet">Carpet Cleaning</a>
+        <a href="services.html#upholstery">Upholstery Cleaning</a>
+        <a href="services.html#floors">Floor Stripping &amp; Waxing</a>
+        <a href="services.html#flood">Emergency Flood Service</a>
+      </div>
+      <div>
+        <h4>Company</h4>
+        <a href="about.html">About Us</a>
+        <a href="gallery.html">Our Work</a>
+        <a href="index.html#reviews">Reviews</a>
+        <a href="contact.html">Contact</a>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© <span id="year"></span> Execu-Care Carpet Cleaning. All rights reserved.</span>
+      <span>TX · (972) 681-7751</span>
+    </div>
+  </div>
+</footer>
+
+<script>
+  document.getElementById('year').textContent = new Date().getFullYear();
+  const header = document.getElementById('site-header');
+  window.addEventListener('scroll', () => { header.classList.toggle('scrolled', window.scrollY > 10); });
+  const io = new IntersectionObserver((entries) => {
+    entries.forEach(e => { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } });
+  }, { threshold: 0.15 });
+  document.querySelectorAll('.reveal').forEach(el => io.observe(el));
+  const toggle = document.getElementById('menuToggle');
+  const links = document.querySelector('nav.links');
+  toggle.addEventListener('click', () => {
+    const open = links.style.display === 'flex';
+    links.style.display = open ? 'none' : 'flex';
+    links.style.cssText += open ? '' : 'position:absolute; top:100%; left:0; right:0; background:#fff; flex-direction:column; padding:20px 28px; gap:4px; border-bottom:1px solid var(--line);';
+  });
+</script>
+</body>
+</html>

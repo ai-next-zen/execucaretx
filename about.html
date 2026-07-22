@@ -1,0 +1,377 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>About Us | Execu-Care Carpet Cleaning — TX</title>
+<meta name="description" content="Meet Execu-Care Carpet Cleaning — a family-owned business serving TX for over 30 years with honest pricing and hospital-grade equipment.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Libre+Franklin:wght@400;500;600;700;800;900&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --navy:#0E2A3B;
+    --navy-deep:#0A1F2C;
+    --teal:#12776D;
+    --teal-light:#1A9587;
+    --aqua-tint:#E7F4F0;
+    --amber:#F0A63A;
+    --amber-deep:#D98A1E;
+    --paper:#FCFCFA;
+    --ink:#16242C;
+    --ink-soft:#4C5B63;
+    --line:#DDE6E4;
+    --white:#FFFFFF;
+    --radius:14px;
+    --shadow:0 20px 40px -20px rgba(14,42,59,0.25);
+  }
+  *{box-sizing:border-box;}
+  html{scroll-behavior:smooth;}
+  body{
+    margin:0;
+    font-family:'Inter',-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;
+    background:var(--paper);
+    color:var(--ink);
+    line-height:1.6;
+    -webkit-font-smoothing:antialiased;
+  }
+  h1,h2,h3,h4{
+    font-family:'Libre Franklin',sans-serif;
+    color:var(--navy);
+    margin:0 0 0.5em;
+    line-height:1.08;
+    letter-spacing:-0.01em;
+  }
+  .mono{
+    font-family:'IBM Plex Mono',monospace;
+    letter-spacing:0.04em;
+    text-transform:uppercase;
+  }
+  img{max-width:100%;display:block;}
+  a{color:inherit;text-decoration:none;}
+  .wrap{max-width:1180px;margin:0 auto;padding:0 28px;}
+  section{padding:96px 0;}
+  @media(max-width:768px){ section{padding:64px 0;} }
+
+  @media (prefers-reduced-motion: reduce){
+    *{animation-duration:0.001ms !important; transition-duration:0.001ms !important;}
+  }
+
+  /* ---------- HEADER ---------- */
+  header{
+    position:sticky; top:0; z-index:100;
+    background:rgba(252,252,250,0.92);
+    backdrop-filter:blur(10px);
+    border-bottom:1px solid transparent;
+    transition:border-color .3s ease, box-shadow .3s ease;
+  }
+  header.scrolled{ border-color:var(--line); box-shadow:0 4px 24px -12px rgba(14,42,59,0.15); }
+  .nav{ display:flex; align-items:center; justify-content:space-between; padding:16px 28px; max-width:1180px; margin:0 auto; }
+  .brand{ display:flex; align-items:center; gap:10px; font-family:'Libre Franklin',sans-serif; font-weight:800; font-size:1.25rem; color:var(--navy); }
+  .brand .mark{
+    width:38px;height:38px;border-radius:9px;
+    background:linear-gradient(135deg,var(--teal),var(--navy));
+    display:flex;align-items:center;justify-content:center;
+    color:#fff; font-weight:900; font-size:1.1rem;
+  }
+  .brand small{ display:block; font-family:'IBM Plex Mono',monospace; font-size:0.6rem; font-weight:500; color:var(--ink-soft); letter-spacing:0.08em; text-transform:uppercase; }
+  nav.links{ display:flex; gap:32px; }
+  nav.links a{ font-size:0.94rem; font-weight:600; color:var(--ink-soft); transition:color .2s; }
+  nav.links a:hover{ color:var(--teal); }
+  nav.links a.active{ color:var(--teal); }
+  .nav-cta{ display:flex; align-items:center; gap:16px; }
+  .phone-pill{ display:flex; align-items:center; gap:8px; font-family:'IBM Plex Mono',monospace; font-weight:600; font-size:0.95rem; color:var(--navy); }
+  .btn{
+    display:inline-flex; align-items:center; justify-content:center; gap:8px;
+    padding:13px 26px; border-radius:999px; font-weight:700; font-size:0.95rem;
+    cursor:pointer; border:2px solid transparent; transition:transform .2s ease, box-shadow .2s ease, background .2s ease;
+  }
+  .btn:hover{ transform:translateY(-2px); }
+  .btn:focus-visible{ outline:3px solid var(--amber); outline-offset:2px; }
+  .btn-primary{ background:var(--teal); color:#fff; box-shadow:0 10px 24px -10px rgba(18,119,109,0.6); }
+  .btn-primary:hover{ background:var(--teal-light); }
+  .btn-ghost{ background:transparent; border-color:var(--navy); color:var(--navy); }
+  .btn-ghost:hover{ background:var(--navy); color:#fff; }
+  .menu-toggle{ display:none; background:none; border:none; cursor:pointer; padding:6px; }
+  .menu-toggle span{ display:block; width:24px; height:2px; background:var(--navy); margin:5px 0; }
+  @media(max-width:900px){
+    nav.links{ display:none; }
+    .phone-pill{ display:none; }
+    .menu-toggle{ display:block; }
+  }
+
+  /* ---------- PAGE HERO ---------- */
+  .page-hero{ padding:64px 0 20px; }
+  .eyebrow{
+    display:inline-flex; align-items:center; gap:8px;
+    font-family:'IBM Plex Mono',monospace; font-size:0.72rem; font-weight:600;
+    color:var(--teal); background:var(--aqua-tint); border:1px solid #cdeae3;
+    padding:6px 14px; border-radius:999px; text-transform:uppercase; letter-spacing:0.08em; margin-bottom:22px;
+  }
+  .page-hero h1{ font-size:clamp(2.1rem,4vw,3.2rem); font-weight:900; max-width:22ch; }
+  .page-hero p.lead{ font-size:1.1rem; color:var(--ink-soft); max-width:56ch; margin:20px 0 0; }
+  .breadcrumb{ font-family:'IBM Plex Mono',monospace; font-size:0.78rem; color:var(--ink-soft); margin-bottom:20px; }
+  .breadcrumb a{ color:var(--teal); font-weight:600; }
+
+  /* ---------- STORY / SPLIT ---------- */
+  .story{ display:grid; grid-template-columns:1fr 1fr; gap:56px; align-items:center; }
+  @media(max-width:900px){ .story{ grid-template-columns:1fr; } }
+  .story img{ border-radius:20px; box-shadow:var(--shadow); width:100%; aspect-ratio:4/3.4; object-fit:cover; }
+  .story h2{ font-size:clamp(1.8rem,3vw,2.3rem); font-weight:800; }
+  .story p{ color:var(--ink-soft); margin-bottom:16px; }
+
+  /* ---------- STAT BAND ---------- */
+  .stat-band{ background:var(--navy); padding:56px 0; }
+  .stat-band .wrap{ display:flex; flex-wrap:wrap; justify-content:space-between; gap:32px; }
+  .stat-band .stat{ color:#fff; text-align:center; flex:1; min-width:140px; }
+  .stat-band .num{ font-family:'Libre Franklin',sans-serif; font-weight:900; font-size:2.4rem; color:var(--amber); }
+  .stat-band .lbl{ font-family:'IBM Plex Mono',monospace; font-size:0.72rem; text-transform:uppercase; letter-spacing:0.06em; color:#B9E4DC; margin-top:6px; }
+
+  /* ---------- VALUES ---------- */
+  .section-head{ max-width:640px; margin-bottom:52px; }
+  .section-head h2{ font-size:clamp(1.9rem,3vw,2.6rem); font-weight:800; }
+  .section-head p{ color:var(--ink-soft); font-size:1.05rem; margin-top:14px; }
+  .values-grid{ display:grid; grid-template-columns:repeat(3,1fr); gap:22px; }
+  @media(max-width:900px){ .values-grid{ grid-template-columns:1fr; } }
+  .value-card{ background:#fff; border:1px solid var(--line); border-radius:var(--radius); padding:30px 26px; transition:transform .25s ease, box-shadow .25s ease; }
+  .value-card:hover{ transform:translateY(-4px); box-shadow:var(--shadow); }
+  .value-card .icon{ width:46px;height:46px;border-radius:11px; background:var(--aqua-tint); color:var(--teal); display:flex; align-items:center; justify-content:center; margin-bottom:18px; }
+  .value-card h3{ font-size:1.08rem; font-weight:700; margin-bottom:8px; }
+  .value-card p{ color:var(--ink-soft); font-size:0.92rem; margin:0; }
+
+  /* ---------- TEAM / TIMELINE ---------- */
+  .timeline{ position:relative; padding-left:32px; border-left:2px solid var(--line); display:flex; flex-direction:column; gap:40px; }
+  .tl-item{ position:relative; }
+  .tl-item::before{ content:""; position:absolute; left:-39px; top:4px; width:14px; height:14px; border-radius:50%; background:var(--teal); box-shadow:0 0 0 4px var(--aqua-tint); }
+  .tl-item .yr{ font-family:'IBM Plex Mono',monospace; font-size:0.78rem; color:var(--teal); font-weight:700; text-transform:uppercase; }
+  .tl-item h4{ font-size:1.1rem; margin:8px 0 6px; }
+  .tl-item p{ color:var(--ink-soft); margin:0; max-width:60ch; }
+
+  /* ---------- CTA BAND ---------- */
+  .cta-band{
+    background:linear-gradient(120deg,var(--amber) 0%, var(--amber-deep) 100%);
+    border-radius:22px; padding:44px 40px; color:var(--navy-deep);
+    display:flex; justify-content:space-between; align-items:center; gap:30px; flex-wrap:wrap;
+  }
+  .cta-band h3{ font-size:1.6rem; margin-bottom:8px; color:var(--navy-deep); }
+  .cta-band p{ margin:0; max-width:46ch; font-weight:500; }
+
+  /* ---------- FOOTER ---------- */
+  footer{ background:var(--navy-deep); color:#B9C7CC; padding:56px 0 28px; }
+  .foot-grid{ display:grid; grid-template-columns:1.4fr 1fr 1fr; gap:40px; margin-bottom:40px; }
+  @media(max-width:700px){ .foot-grid{ grid-template-columns:1fr; } }
+  footer h4{ color:#fff; font-size:0.95rem; margin-bottom:14px; }
+  footer a{ color:#B9C7CC; display:block; padding:5px 0; font-size:0.92rem; transition:color .2s; }
+  footer a:hover{ color:var(--amber); }
+  .foot-bottom{ border-top:1px solid rgba(255,255,255,0.1); padding-top:22px; display:flex; justify-content:space-between; flex-wrap:wrap; gap:10px; font-size:0.82rem; }
+
+  .reveal{ opacity:0; transform:translateY(18px); transition:opacity .7s ease, transform .7s ease; }
+  .reveal.in{ opacity:1; transform:none; }
+</style>
+</head>
+<body>
+
+<header id="site-header">
+  <div class="nav">
+    <a href="index.html" class="brand">
+      <span class="mark">EC</span>
+      <span>Execu-Care<small>Carpet &amp; Floor Care · TX</small></span>
+    </a>
+    <nav class="links">
+      <a href="index.html#services">Services</a>
+      <a href="about.html" class="active">About</a>
+      <a href="gallery.html">Gallery</a>
+      <a href="index.html#reviews">Reviews</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+    <div class="nav-cta">
+      <a class="phone-pill" href="tel:9726817751">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none"><path d="M6.6 10.8c1.4 2.8 3.8 5.1 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.5.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1C10.6 21 3 13.4 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.2.2 2.4.6 3.5.1.4 0 .8-.2 1L6.6 10.8z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg>
+        (972) 681-7751
+      </a>
+      <a class="btn btn-primary" href="tel:9726817751">Get a Free Quote</a>
+    </div>
+    <button class="menu-toggle" aria-label="Open menu" id="menuToggle"><span></span><span></span><span></span></button>
+  </div>
+</header>
+
+<main>
+  <!-- PAGE HERO -->
+  <section class="page-hero">
+    <div class="wrap">
+      <div class="breadcrumb"><a href="index.html">Home</a> / About Us</div>
+      <span class="eyebrow">● Our Story</span>
+      <h1>Three decades of showing up and doing it right.</h1>
+      <p class="lead">Execu-Care started as a small family operation in Garland and never lost that mindset — even as we grew into a trusted name across the metro. Here's who we are and why homeowners keep calling us back.</p>
+    </div>
+  </section>
+
+  <!-- STORY -->
+  <section>
+    <div class="wrap">
+      <div class="story reveal">
+        <img src="img/photo-1527515637462-cff94eecc1ac_w1200" alt="Bright, clean living room with fresh carpet">
+        <div>
+          <span class="eyebrow">Since the Early 1990s</span>
+          <h2>Built on referrals, not gimmicks.</h2>
+          <p>Execu-Care Carpet Cleaning opened its doors in Garland, Texas with one goal: clean carpets and floors the right way, every time, no shortcuts. Three decades later, that's still the entire business plan.</p>
+          <p>We've cleaned everything from single-family living rooms to full commercial office suites, and the majority of our calls still come from repeat customers and word of mouth — the kind of trust you can't buy with an ad.</p>
+          <p>Today we're still family-run, still local, and still answering the phone ourselves — including for emergency flood calls at 2 a.m.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- STAT BAND -->
+  <div class="stat-band">
+    <div class="wrap">
+      <div class="stat"><div class="num">30+</div><div class="lbl">Years in Business</div></div>
+      <div class="stat"><div class="num">4.9★</div><div class="lbl">Average Yelp Rating</div></div>
+      <div class="stat"><div class="num">24/7</div><div class="lbl">Emergency Availability</div></div>
+      <div class="stat"><div class="num">7</div><div class="lbl">Cities Served</div></div>
+    </div>
+  </div>
+
+  <!-- VALUES -->
+  <section>
+    <div class="wrap">
+      <div class="section-head reveal">
+        <span class="eyebrow">What We Stand For</span>
+        <h2>The rules we don't break.</h2>
+        <p>These aren't slogans on a wall — they're how every job gets run, from the first phone call to the final walkthrough.</p>
+      </div>
+      <div class="values-grid">
+        <div class="value-card reveal">
+          <div class="icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none"><path d="M9 12l2 2 4-4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/><circle cx="12" cy="12" r="9" stroke="currentColor" stroke-width="1.7"/></svg></div>
+          <h3>Honest Pricing</h3>
+          <p>You get a straight quote over the phone — no inflated "estimate" that doubles once we're in your home.</p>
+        </div>
+        <div class="value-card reveal">
+          <div class="icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none"><path d="M12 2 4 5v6c0 5 3.4 9 8 11 4.6-2 8-6 8-11V5l-8-3z" stroke="currentColor" stroke-width="1.7"/></svg></div>
+          <h3>Licensed &amp; Insured</h3>
+          <p>Every technician who steps into your home or business is covered, trained, and accountable.</p>
+        </div>
+        <div class="value-card reveal">
+          <div class="icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none"><path d="M12 21c4-3.5 7-6.6 7-10.5A7 7 0 0 0 5 10.5C5 14.4 8 17.5 12 21z" stroke="currentColor" stroke-width="1.7"/></svg></div>
+          <h3>Family-Owned</h3>
+          <p>We're not a franchise or a call center. You're talking to the people who actually run the business.</p>
+        </div>
+        <div class="value-card reveal">
+          <div class="icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="9" stroke="currentColor" stroke-width="1.7"/><path d="M12 7v5l3.5 2" stroke="currentColor" stroke-width="1.7"/></svg></div>
+          <h3>Always On Call</h3>
+          <p>Floods and spills don't wait for business hours, so neither do we — 24 hours a day, 7 days a week.</p>
+        </div>
+        <div class="value-card reveal">
+          <div class="icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none"><path d="M4 20V6a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v14" stroke="currentColor" stroke-width="1.7"/><path d="M4 20h16M8 20v-6h8v6" stroke="currentColor" stroke-width="1.7"/></svg></div>
+          <h3>Right Equipment, Every Job</h3>
+          <p>Hospital-grade hot-water extraction and enzyme treatments — not a rented box-store machine.</p>
+        </div>
+        <div class="value-card reveal">
+          <div class="icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none"><path d="M6.6 10.8c1.4 2.8 3.8 5.1 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.5.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1C10.6 21 3 13.4 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.2.2 2.4.6 3.5.1.4 0 .8-.2 1L6.6 10.8z" stroke="currentColor" stroke-width="1.6"/></svg></div>
+          <h3>We Answer the Phone</h3>
+          <p>Real conversation, real answers — not an automated maze. Call and you'll talk to a real person.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TIMELINE -->
+  <section style="background:var(--aqua-tint);">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <span class="eyebrow">Our Journey</span>
+        <h2>From one truck to a trusted name in Garland.</h2>
+      </div>
+      <div class="timeline reveal">
+        <div class="tl-item">
+          <div class="yr">Early 1990s</div>
+          <h4>Execu-Care opens in TX</h4>
+          <p>A small, family-run crew begins serving local homes with carpet and upholstery cleaning.</p>
+        </div>
+        <div class="tl-item">
+          <div class="yr">2000s</div>
+          <h4>Commercial &amp; floor care added</h4>
+          <p>We expand into floor stripping, waxing, and commercial contracts across the metro.</p>
+        </div>
+        <div class="tl-item">
+          <div class="yr">2010s</div>
+          <h4>24-hour emergency flood service launches</h4>
+          <p>Rapid-response water extraction becomes a core part of what we offer, day or night.</p>
+        </div>
+        <div class="tl-item">
+          <div class="yr">Today</div>
+          <h4>Still family-owned, still local</h4>
+          <p>Three decades in, we're still answering our own phones and standing behind every job.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section style="padding-top:0;">
+    <div class="wrap">
+      <div class="cta-band reveal">
+        <div>
+          <h3>Ready to see the difference?</h3>
+          <p>Call now for a free, honest quote — no pressure, no gimmicks.</p>
+        </div>
+        <a class="btn" style="background:var(--navy-deep); color:#fff;" href="tel:9726817751">Call (972) 681-7751</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <div class="brand" style="color:#fff; margin-bottom:14px;">
+          <span class="mark">EC</span><span>Execu-Care</span>
+        </div>
+        <p style="max-width:34ch; font-size:0.9rem;">Family-owned carpet, upholstery, and floor care serving TX and the surrounding metro for over 30 years.</p>
+      </div>
+      <div>
+        <h4>Services</h4>
+        <a href="index.html#services">Carpet Cleaning</a>
+        <a href="index.html#services">Upholstery Cleaning</a>
+        <a href="index.html#services">Floor Stripping &amp; Waxing</a>
+        <a href="index.html#services">Emergency Flood Service</a>
+      </div>
+      <div>
+        <h4>Company</h4>
+        <a href="about.html">About Us</a>
+        <a href="gallery.html">Our Work</a>
+        <a href="index.html#reviews">Reviews</a>
+        <a href="contact.html">Contact</a>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© <span id="year"></span> Execu-Care Carpet Cleaning. All rights reserved.</span>
+      <span>TX · (972) 681-7751</span>
+    </div>
+  </div>
+</footer>
+
+<script>
+  document.getElementById('year').textContent = new Date().getFullYear();
+
+  const header = document.getElementById('site-header');
+  window.addEventListener('scroll', () => {
+    header.classList.toggle('scrolled', window.scrollY > 10);
+  });
+
+  const io = new IntersectionObserver((entries) => {
+    entries.forEach(e => { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } });
+  }, { threshold: 0.15 });
+  document.querySelectorAll('.reveal').forEach(el => io.observe(el));
+
+  const toggle = document.getElementById('menuToggle');
+  const links = document.querySelector('nav.links');
+  toggle.addEventListener('click', () => {
+    const open = links.style.display === 'flex';
+    links.style.display = open ? 'none' : 'flex';
+    links.style.cssText += open ? '' : 'position:absolute; top:100%; left:0; right:0; background:#fff; flex-direction:column; padding:20px 28px; gap:4px; border-bottom:1px solid var(--line);';
+  });
+</script>
+</body>
+</html>

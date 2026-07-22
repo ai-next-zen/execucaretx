@@ -1,0 +1,656 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Execu-Care Carpet Cleaning | TX — 30+ Years Spotless</title>
+<meta name="description" content="Execu-Care Carpet Cleaning has served TX for 30+ years. Carpet, upholstery, floor stripping & waxing, pet odor removal, and 24-hour emergency flood service.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Libre+Franklin:wght@400;500;600;700;800;900&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --navy:#0E2A3B;
+    --navy-deep:#0A1F2C;
+    --teal:#12776D;
+    --teal-light:#1A9587;
+    --aqua-tint:#E7F4F0;
+    --amber:#F0A63A;
+    --amber-deep:#D98A1E;
+    --paper:#FCFCFA;
+    --ink:#16242C;
+    --ink-soft:#4C5B63;
+    --line:#DDE6E4;
+    --white:#FFFFFF;
+    --radius:14px;
+    --shadow:0 20px 40px -20px rgba(14,42,59,0.25);
+  }
+  *{box-sizing:border-box;}
+  html{scroll-behavior:smooth;}
+  body{
+    margin:0;
+    font-family:'Inter',-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;
+    background:var(--paper);
+    color:var(--ink);
+    line-height:1.6;
+    -webkit-font-smoothing:antialiased;
+  }
+  @font-face{ font-family:'Inter'; src:local('Inter'); }
+  h1,h2,h3,h4{
+    font-family:'Libre Franklin',sans-serif;
+    color:var(--navy);
+    margin:0 0 0.5em;
+    line-height:1.08;
+    letter-spacing:-0.01em;
+  }
+  .mono{
+    font-family:'IBM Plex Mono',monospace;
+    letter-spacing:0.04em;
+    text-transform:uppercase;
+  }
+  img{max-width:100%;display:block;}
+  a{color:inherit;text-decoration:none;}
+  .wrap{max-width:1180px;margin:0 auto;padding:0 28px;}
+  section{padding:96px 0;}
+  @media(max-width:768px){ section{padding:64px 0;} }
+
+  /* Reduced motion */
+  @media (prefers-reduced-motion: reduce){
+    *{animation-duration:0.001ms !important; transition-duration:0.001ms !important;}
+  }
+
+  /* ---------- HEADER ---------- */
+  header{
+    position:sticky; top:0; z-index:100;
+    background:rgba(252,252,250,0.92);
+    backdrop-filter:blur(10px);
+    border-bottom:1px solid transparent;
+    transition:border-color .3s ease, box-shadow .3s ease;
+  }
+  header.scrolled{ border-color:var(--line); box-shadow:0 4px 24px -12px rgba(14,42,59,0.15); }
+  .nav{ display:flex; align-items:center; justify-content:space-between; padding:16px 28px; max-width:1180px; margin:0 auto; }
+  .brand{ display:flex; align-items:center; gap:10px; font-family:'Libre Franklin',sans-serif; font-weight:800; font-size:1.25rem; color:var(--navy); }
+  .brand .mark{
+    width:38px;height:38px;border-radius:9px;
+    background:linear-gradient(135deg,var(--teal),var(--navy));
+    display:flex;align-items:center;justify-content:center;
+    color:#fff; font-weight:900; font-size:1.1rem;
+  }
+  .brand small{ display:block; font-family:'IBM Plex Mono',monospace; font-size:0.6rem; font-weight:500; color:var(--ink-soft); letter-spacing:0.08em; text-transform:uppercase; }
+  nav.links{ display:flex; gap:32px; }
+  nav.links a{ font-size:0.94rem; font-weight:600; color:var(--ink-soft); transition:color .2s; }
+  nav.links a:hover{ color:var(--teal); }
+  .nav-cta{ display:flex; align-items:center; gap:16px; }
+  .phone-pill{
+    display:flex; align-items:center; gap:8px;
+    font-family:'IBM Plex Mono',monospace; font-weight:600; font-size:0.95rem;
+    color:var(--navy);
+  }
+  .btn{
+    display:inline-flex; align-items:center; justify-content:center; gap:8px;
+    padding:13px 26px; border-radius:999px; font-weight:700; font-size:0.95rem;
+    cursor:pointer; border:2px solid transparent; transition:transform .2s ease, box-shadow .2s ease, background .2s ease;
+  }
+  .btn:hover{ transform:translateY(-2px); }
+  .btn:focus-visible{ outline:3px solid var(--amber); outline-offset:2px; }
+  .btn-primary{ background:var(--teal); color:#fff; box-shadow:0 10px 24px -10px rgba(18,119,109,0.6); }
+  .btn-primary:hover{ background:var(--teal-light); }
+  .btn-ghost{ background:transparent; border-color:var(--navy); color:var(--navy); }
+  .btn-ghost:hover{ background:var(--navy); color:#fff; }
+  .btn-amber{ background:var(--amber); color:var(--navy-deep); box-shadow:0 10px 24px -10px rgba(240,166,58,0.6); }
+  .btn-amber:hover{ background:var(--amber-deep); }
+  .menu-toggle{ display:none; background:none; border:none; cursor:pointer; padding:6px; }
+  .menu-toggle span{ display:block; width:24px; height:2px; background:var(--navy); margin:5px 0; }
+  @media(max-width:900px){
+    nav.links{ display:none; }
+    .phone-pill{ display:none; }
+    .menu-toggle{ display:block; }
+  }
+
+  /* ---------- HERO ---------- */
+  .hero{ padding:64px 0 88px; }
+  .hero .wrap{ display:grid; grid-template-columns:1.05fr 0.95fr; gap:56px; align-items:center; }
+  @media(max-width:960px){ .hero .wrap{ grid-template-columns:1fr; } }
+  .eyebrow{
+    display:inline-flex; align-items:center; gap:8px;
+    font-family:'IBM Plex Mono',monospace; font-size:0.72rem; font-weight:600;
+    color:var(--teal); background:var(--aqua-tint); border:1px solid #cdeae3;
+    padding:6px 14px; border-radius:999px; text-transform:uppercase; letter-spacing:0.08em; margin-bottom:22px;
+  }
+  .hero h1{ font-size:clamp(2.3rem,4.4vw,3.6rem); font-weight:900; }
+  .hero h1 em{ font-style:normal; color:var(--teal); }
+  .hero p.lead{ font-size:1.14rem; color:var(--ink-soft); max-width:46ch; margin:20px 0 32px; }
+  .hero-ctas{ display:flex; gap:14px; flex-wrap:wrap; margin-bottom:40px; }
+  .stat-row{ display:flex; gap:36px; flex-wrap:wrap; }
+  .stat{ }
+  .stat .num{ font-family:'Libre Franklin',sans-serif; font-weight:900; font-size:1.9rem; color:var(--navy); }
+  .stat .lbl{ font-family:'IBM Plex Mono',monospace; font-size:0.68rem; color:var(--ink-soft); text-transform:uppercase; letter-spacing:0.06em; }
+
+  /* Signature: clean-sweep image reveal */
+  .sweep{
+    position:relative; border-radius:20px; overflow:hidden; box-shadow:var(--shadow);
+    aspect-ratio:4/4.6; background:var(--navy);
+  }
+  .sweep img{ position:absolute; inset:0; width:100%; height:100%; object-fit:cover; }
+  .sweep .before{ filter:grayscale(0.55) brightness(0.72) saturate(0.6); }
+  .sweep .after{
+    clip-path:polygon(62% 0, 100% 0, 100% 100%, 38% 100%);
+    animation:sweepReveal 2.6s cubic-bezier(.65,0,.35,1) 0.4s both;
+  }
+  @keyframes sweepReveal{
+    0%{ clip-path:polygon(100% 0, 100% 0, 100% 100%, 100% 100%); }
+    100%{ clip-path:polygon(62% 0, 100% 0, 100% 100%, 38% 100%); }
+  }
+  .sweep-tag{
+    position:absolute; bottom:18px; left:18px; right:18px;
+    background:rgba(14,42,59,0.82); backdrop-filter:blur(6px);
+    color:#fff; padding:14px 18px; border-radius:12px;
+    display:flex; justify-content:space-between; align-items:center; gap:10px;
+  }
+  .sweep-tag span{ font-family:'IBM Plex Mono',monospace; font-size:0.72rem; text-transform:uppercase; letter-spacing:0.06em; color:#B9E4DC; }
+  .sweep-tag strong{ font-family:'Libre Franklin',sans-serif; font-size:1rem; }
+
+  /* ---------- TRUST STRIP ---------- */
+  .trust{ background:var(--navy); padding:26px 0; }
+  .trust .wrap{ display:flex; flex-wrap:wrap; justify-content:space-between; gap:20px; }
+  .trust-item{ display:flex; align-items:center; gap:10px; color:#DCEAE6; font-size:0.88rem; font-weight:600; }
+  .trust-item svg{ flex-shrink:0; }
+
+  /* ---------- SECTION HEADS ---------- */
+  .section-head{ max-width:640px; margin-bottom:52px; }
+  .section-head .eyebrow{ margin-bottom:16px; }
+  .section-head h2{ font-size:clamp(1.9rem,3vw,2.6rem); font-weight:800; }
+  .section-head p{ color:var(--ink-soft); font-size:1.05rem; margin-top:14px; }
+
+  /* ---------- SERVICES ---------- */
+  .services-grid{ display:grid; grid-template-columns:repeat(3,1fr); gap:22px; }
+  @media(max-width:900px){ .services-grid{ grid-template-columns:repeat(2,1fr); } }
+  @media(max-width:600px){ .services-grid{ grid-template-columns:1fr; } }
+  .service-card{
+    background:#fff; border:1px solid var(--line); border-radius:var(--radius);
+    padding:30px 26px; transition:transform .25s ease, box-shadow .25s ease, border-color .25s ease;
+  }
+  .service-card:hover{ transform:translateY(-4px); box-shadow:var(--shadow); border-color:transparent; }
+  .service-card .icon{
+    width:46px;height:46px;border-radius:11px; background:var(--aqua-tint); color:var(--teal);
+    display:flex; align-items:center; justify-content:center; margin-bottom:18px;
+  }
+  .service-card h3{ font-size:1.08rem; font-weight:700; margin-bottom:8px; }
+  .service-card p{ color:var(--ink-soft); font-size:0.92rem; margin:0; }
+
+  /* ---------- FLASH DEAL ---------- */
+  .deal{
+    background:linear-gradient(120deg,var(--amber) 0%, var(--amber-deep) 100%);
+    border-radius:22px; padding:24px 28px; color:var(--navy-deep);
+    display:flex; justify-content:space-between; align-items:center; gap:18px; flex-wrap:wrap;
+  }
+  .deal h3{ font-size:1.32rem; margin-bottom:6px; color:var(--navy-deep); }
+  .deal p{ margin:0; max-width:42ch; font-size:0.95rem; font-weight:500; }
+  .deal .price-tags{ display:flex; gap:12px; flex-wrap:wrap; }
+  .price-tag{ background:rgba(255,255,255,0.55); border-radius:12px; padding:10px 14px; text-align:center; min-width:120px; }
+  .price-tag .amt{ font-family:'Libre Franklin',sans-serif; font-weight:900; font-size:1.3rem; }
+  .price-tag .desc{ font-size:0.72rem; font-weight:600; }
+  .deal .btn{ margin-left:auto; padding:11px 18px; }
+
+  /* ---------- PROCESS ---------- */
+  .process{ display:grid; grid-template-columns:repeat(4,1fr); gap:24px; }
+  @media(max-width:900px){ .process{ grid-template-columns:repeat(2,1fr); } }
+  @media(max-width:560px){ .process{ grid-template-columns:1fr; } }
+  .step{ position:relative; padding-top:8px; }
+  .step .idx{ font-family:'IBM Plex Mono',monospace; font-size:0.95rem; color:var(--teal); font-weight:600; }
+  .step h4{ font-size:1.05rem; margin:10px 0 8px; }
+  .step p{ color:var(--ink-soft); font-size:0.92rem; margin:0; }
+  .step:not(:last-child)::after{
+    content:""; position:absolute; top:14px; right:-14px; width:24px; height:1px; background:var(--line);
+    display:none;
+  }
+  @media(min-width:901px){ .step:not(:last-child)::after{ display:block; } }
+
+  /* ---------- GALLERY ---------- */
+  .gallery{ display:grid; grid-template-columns:1.3fr 1fr 1fr; grid-template-rows:auto auto; gap:16px; }
+  .gallery img{ width:100%; height:100%; object-fit:cover; border-radius:16px; }
+  .gallery .g1{ grid-row:1 / 3; }
+  @media(max-width:760px){
+    .gallery{ grid-template-columns:1fr 1fr; }
+    .gallery .g1{ grid-row:auto; grid-column:1/3; }
+  }
+
+  /* ---------- TESTIMONIAL ---------- */
+  .review-section{ position:relative; }
+  .review-row{ display:flex; gap:22px; overflow-x:auto; padding-bottom:10px; margin:0 -28px; scroll-snap-type:x mandatory; -webkit-overflow-scrolling:touch; }
+  .review-row::-webkit-scrollbar{ display:none; }
+  .review-card{ flex:0 0 min(320px, 85%); background:#fff; border-radius:24px; padding:32px; box-shadow:0 24px 60px rgba(14,42,59,0.08); scroll-snap-align:start; min-width:320px; }
+  .review-card .stars{ color:var(--amber); font-size:1.1rem; letter-spacing:2px; margin-bottom:16px; }
+  .review-card blockquote{ font-family:'Libre Franklin',sans-serif; font-size:1rem; font-weight:600; color:var(--navy); margin:0 0 20px; line-height:1.6; }
+  .review-card .testi-who{ display:flex; align-items:center; gap:14px; font-family:'IBM Plex Mono',monospace; font-size:0.86rem; color:var(--ink-soft); }
+  .review-card .avatar{ width:40px;height:40px;border-radius:50%; background:var(--teal); display:flex; align-items:center; justify-content:center; font-weight:700; color:#fff; font-family:'Libre Franklin',sans-serif; }
+  .review-card .review-source{ text-transform:uppercase; font-size:0.72rem; letter-spacing:0.12em; color:var(--ink-soft); margin-top:8px; }
+  .review-nav{ position:static; display:flex; gap:10px; justify-content:center; margin-top:18px; }
+  .review-nav button{ width:42px; height:42px; border-radius:50%; border:none; background:#fff; box-shadow:0 12px 30px rgba(14,42,59,0.08); color:var(--navy); cursor:pointer; display:flex; align-items:center; justify-content:center; font-size:1.2rem; }
+  .review-nav button:focus-visible{ outline:3px solid var(--amber); }
+  .review-nav button:hover{ transform:translateY(-1px); }
+  .review-controls{ display:none; }
+
+  @media(max-width:900px){
+    .review-section{ padding-left:28px; padding-right:28px; }
+  }
+
+  @media(max-width:620px){
+    .review-card{ min-width:280px; }
+    .review-nav{ display:none; }
+  }
+
+  /* ---------- SERVICE AREA / CONTACT ---------- */
+  .contact-grid{ display:grid; grid-template-columns:1fr 1fr; gap:56px; align-items:start; }
+  @media(max-width:900px){ .contact-grid{ grid-template-columns:1fr; } }
+  .area-tags{ display:flex; flex-wrap:wrap; gap:10px; margin-top:22px; }
+  .area-tags span{ background:var(--aqua-tint); color:var(--teal); font-family:'IBM Plex Mono',monospace; font-size:0.78rem; padding:8px 14px; border-radius:999px; font-weight:600; }
+  .info-card{ background:#fff; border:1px solid var(--line); border-radius:var(--radius); padding:32px; }
+  .info-row{ display:flex; gap:16px; padding:16px 0; border-bottom:1px solid var(--line); }
+  .info-row:last-child{ border-bottom:none; }
+  .info-row .ic{ width:40px;height:40px;border-radius:10px; background:var(--aqua-tint); color:var(--teal); display:flex; align-items:center; justify-content:center; flex-shrink:0; }
+  .info-row .t{ font-family:'IBM Plex Mono',monospace; font-size:0.68rem; text-transform:uppercase; color:var(--ink-soft); letter-spacing:0.06em; }
+  .info-row .v{ font-weight:700; color:var(--navy); font-size:1.02rem; }
+
+  /* ---------- FOOTER ---------- */
+  footer{ background:var(--navy-deep); color:#B9C7CC; padding:56px 0 28px; }
+  .foot-grid{ display:grid; grid-template-columns:1.4fr 1fr 1fr; gap:40px; margin-bottom:40px; }
+  @media(max-width:700px){ .foot-grid{ grid-template-columns:1fr; } }
+  footer h4{ color:#fff; font-size:0.95rem; margin-bottom:14px; }
+  footer a{ color:#B9C7CC; display:block; padding:5px 0; font-size:0.92rem; transition:color .2s; }
+  footer a:hover{ color:var(--amber); }
+  .foot-bottom{ border-top:1px solid rgba(255,255,255,0.1); padding-top:22px; display:flex; justify-content:space-between; flex-wrap:wrap; gap:10px; font-size:0.82rem; }
+
+  .reveal{ opacity:0; transform:translateY(18px); transition:opacity .7s ease, transform .7s ease; }
+  .reveal.in{ opacity:1; transform:none; }
+</style>
+</head>
+<body>
+
+<header id="site-header">
+  <div class="nav">
+    <a href="#top" class="brand">
+      <span class="mark">EC</span>
+      <span>Execu-Care<small>Carpet &amp; Floor Care</small></span>
+    </a>
+    <nav class="links">
+      <a href="services.html">Services</a>
+      <a href="about.html">About</a>
+      <a href="gallery.html">Gallery</a>
+      <a href="#reviews">Reviews</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+    <div class="nav-cta">
+      <a class="phone-pill" href="tel:9726817751">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none"><path d="M6.6 10.8c1.4 2.8 3.8 5.1 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.5.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1C10.6 21 3 13.4 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.2.2 2.4.6 3.5.1.4 0 .8-.2 1L6.6 10.8z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg>
+        (972) 681-7751
+      </a>
+      <a class="btn btn-primary" href="tel:9726817751">Get a Free Quote</a>
+    </div>
+    <button class="menu-toggle" aria-label="Open menu" id="menuToggle"><span></span><span></span><span></span></button>
+  </div>
+</header>
+
+<main id="top">
+  <!-- FLASH DEAL -->
+  <section style="padding:18px 0 10px;">
+    <div class="wrap">
+      <div class="deal reveal">
+        <div>
+          <h3>This month's cleaning special</h3>
+          <p>Two ways to save on upholstery &amp; carpet cleaning — mention this page when you call to lock in the rate.</p>
+        </div>
+        <div class="price-tags">
+          <div class="price-tag"><div class="amt">$149.99</div><div class="desc">Sofa, loveseat &amp; chair cleaning</div></div>
+          <div class="price-tag"><div class="amt">$99</div><div class="desc">3 rooms + hallway carpet cleaning</div></div>
+        </div>
+        <a class="btn" style="background:var(--navy-deep); color:#fff;" href="tel:9726817751">Claim This Rate</a>
+      </div>
+    </div>
+  </section>
+  <!-- HERO -->
+  <section class="hero">
+    <div class="wrap">
+      <div>
+        <span class="eyebrow">● Family-Owned Since the Early 1990s</span>
+        <h1>30&nbsp;years of turning <em>dingy</em> into done right.</h1>
+        <p class="lead">Execu-Care has been Garland, Texas's trusted carpet, upholstery, and floor care crew for three decades — deep cleaning homes and businesses with the same care every single visit.</p>
+        <div class="hero-ctas">
+          <a class="btn btn-primary" href="tel:9726817751">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none"><path d="M6.6 10.8c1.4 2.8 3.8 5.1 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.5.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1C10.6 21 3 13.4 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.2.2 2.4.6 3.5.1.4 0 .8-.2 1L6.6 10.8z" fill="currentColor"/></svg>
+            Call (972) 681-7751
+          </a>
+          <a class="btn btn-ghost" href="contact.html">Request a Free Quote</a>
+        </div>
+        <div class="stat-row">
+          <div class="stat"><div class="num">30+</div><div class="lbl">Years in Garland</div></div>
+          <div class="stat"><div class="num">4.9★</div><div class="lbl">Yelp Rating</div></div>
+          <div class="stat"><div class="num">24/7</div><div class="lbl">Emergency Flood Service</div></div>
+        </div>
+      </div>
+      <div class="sweep" role="img" aria-label="Before and after carpet cleaning comparison">
+        <img class="before" src="img/photo-1731119416771-b400a5faeef7_w1200" alt="Worn carpet before cleaning">
+        <img class="after" src="img/photo-1616450088319-ff2ea6e7cc68_w1200" alt="Bright clean carpet after service">
+        <div class="sweep-tag"><span>Before → After</span><strong>Same-day results</strong></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TRUST STRIP -->
+  <div class="trust">
+    <div class="wrap">
+      <div class="trust-item"><svg width="18" height="18" viewBox="0 0 24 24" fill="none"><path d="M12 2 4 5v6c0 5 3.4 9 8 11 4.6-2 8-6 8-11V5l-8-3z" stroke="#7FD3C4" stroke-width="1.6"/></svg>Licensed &amp; Insured</div>
+      <div class="trust-item"><svg width="18" height="18" viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="9" stroke="#7FD3C4" stroke-width="1.6"/><path d="M12 7v5l3.5 2" stroke="#7FD3C4" stroke-width="1.6" stroke-linecap="round"/></svg>24-Hour Emergency Service</div>
+      <div class="trust-item"><svg width="18" height="18" viewBox="0 0 24 24" fill="none"><path d="M3 10h18M7 6v4M17 6v4M5 6h14a1 1 0 0 1 1 1v12a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1z" stroke="#7FD3C4" stroke-width="1.6"/></svg>Serving Garland Since Day One</div>
+      <div class="trust-item"><svg width="18" height="18" viewBox="0 0 24 24" fill="none"><rect x="3" y="5" width="18" height="14" rx="2" stroke="#7FD3C4" stroke-width="1.6"/><path d="M3 9h18" stroke="#7FD3C4" stroke-width="1.6"/></svg>All Major Credit Cards Accepted</div>
+    </div>
+  </div>
+
+  <!-- SERVICES -->
+  <section id="services">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <span class="eyebrow">What We Clean</span>
+        <h2>One crew, every surface in the building.</h2>
+        <p>From a single sofa to a full commercial complex, we bring hospital-grade equipment and three decades of stain knowledge to every job.</p>
+      </div>
+      <div class="services-grid">
+        <div class="service-card reveal">
+          <div class="icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none"><path d="M4 20V6a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v14" stroke="currentColor" stroke-width="1.7"/><path d="M4 20h16M8 20v-6h8v6" stroke="currentColor" stroke-width="1.7"/></svg></div>
+          <h3>Carpet Cleaning</h3>
+          <p>Deep hot-water extraction that lifts dirt, allergens, and set-in stains from residential and commercial carpet alike.</p>
+        </div>
+        <div class="service-card reveal">
+          <div class="icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none"><path d="M4 12v6a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-6" stroke="currentColor" stroke-width="1.7"/><path d="M4 12a4 4 0 0 1 8 0v0a4 4 0 0 1 8 0" stroke="currentColor" stroke-width="1.7"/></svg></div>
+          <h3>Upholstery Cleaning</h3>
+          <p>Sofas, loveseats, and chairs refreshed with safe, fabric-appropriate solutions that lift odors without soaking the cushions.</p>
+        </div>
+        <div class="service-card reveal">
+          <div class="icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none"><path d="M3 20h18M5 20V8l7-4 7 4v12" stroke="currentColor" stroke-width="1.7"/><path d="M9 20v-6h6v6" stroke="currentColor" stroke-width="1.7"/></svg></div>
+          <h3>Floor Stripping &amp; Waxing</h3>
+          <p>Commercial and residential floors stripped of old finish and rebuilt with a durable, even shine.</p>
+        </div>
+        <div class="service-card reveal">
+          <div class="icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none"><path d="M12 21c4-3.5 7-6.6 7-10.5A7 7 0 0 0 5 10.5C5 14.4 8 17.5 12 21z" stroke="currentColor" stroke-width="1.7"/></svg></div>
+          <h3>Pet Odor &amp; Stain Removal</h3>
+          <p>Enzyme-based treatment that neutralizes odor at the source instead of masking it — safe for pets and kids.</p>
+        </div>
+        <div class="service-card reveal">
+          <div class="icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none"><path d="M3 6h18M3 12h18M3 18h18" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg></div>
+          <h3>Hardwood &amp; Marble Polish</h3>
+          <p>Restoring the natural shine of hardwood, marble, and tile floors without dulling chemicals or excess water.</p>
+        </div>
+        <div class="service-card reveal">
+          <div class="icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none"><path d="M12 2v6M12 22c-4-3-7-7-7-11a7 7 0 0 1 14 0c0 4-3 8-7 11z" stroke="currentColor" stroke-width="1.7"/></svg></div>
+          <h3>Emergency Flood Service</h3>
+          <p>Water damage doesn't wait for business hours — neither do we. Rapid extraction and drying, day or night.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FLASH DEAL -->
+  <section style="padding-top:0;">
+    <div class="wrap">
+      <div class="deal reveal">
+        <div>
+          <h3>This month's cleaning special</h3>
+          <p>Two ways to save on upholstery &amp; carpet cleaning — mention this page when you call to lock in the rate.</p>
+        </div>
+        <div class="price-tags">
+          <div class="price-tag"><div class="amt">$149.99</div><div class="desc">Sofa, loveseat &amp; chair cleaning</div></div>
+          <div class="price-tag"><div class="amt">$99</div><div class="desc">3 rooms + hallway carpet cleaning</div></div>
+        </div>
+        <a class="btn" style="background:var(--navy-deep); color:#fff;" href="tel:9726817751">Claim This Rate</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROCESS -->
+  <section id="process">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <span class="eyebrow">How It Works</span>
+        <h2>Booking us is the easy part.</h2>
+        <p>Four straightforward steps from your first call to a floor you'll actually want to walk on barefoot.</p>
+      </div>
+      <div class="process">
+        <div class="step reveal">
+          <div class="idx">01</div>
+          <h4>Call or request a quote</h4>
+          <p>Tell us what needs cleaning and we'll give you a straight price over the phone.</p>
+        </div>
+        <div class="step reveal">
+          <div class="idx">02</div>
+          <h4>We assess on arrival</h4>
+          <p>Our technician checks fiber type, stains, and traffic areas before setting up.</p>
+        </div>
+        <div class="step reveal">
+          <div class="idx">03</div>
+          <h4>Deep clean, done right</h4>
+          <p>Hot-water extraction or the right method for your surface — no shortcuts.</p>
+        </div>
+        <div class="step reveal">
+          <div class="idx">04</div>
+          <h4>Walkthrough &amp; guarantee</h4>
+          <p>We walk the space with you before we leave. Not happy? We make it right.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- GALLERY -->
+  <section id="gallery" style="background:var(--aqua-tint);">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <span class="eyebrow">Our Work</span>
+        <h2>Rooms our crew has brought back to life.</h2>
+      </div>
+      <div class="gallery reveal">
+        <img class="g1" src="img/photo-1767180276982-302e613e6865_w1200" alt="Bright modern living room with clean sectional sofa and carpet">
+        <img src="img/photo-1527515637462-cff94eecc1ac_w900" alt="Technician performing professional carpet cleaning">
+        <img src="img/photo-1767180276982-302e613e6865_w900" alt="Close-up of clean soft white fabric texture">
+        <img src="img/photo-1527515637462-cff94eecc1ac_w900" alt="Freshly cleaned carpet flooring"style="grid-column:2/4;">
+      </div>
+    </div>
+  </section>
+
+  <!-- TESTIMONIAL -->
+  <section id="reviews">
+    <div class="wrap review-section">
+      <div class="section-head reveal">
+        <span class="eyebrow">What customers say</span>
+        <h2>Real reviews from people who trust Execu-Care.</h2>
+      </div>
+      <div class="review-row reveal" id="reviewRow">
+        <article class="review-card">
+          <div class="stars">★★★★★</div>
+          <blockquote>"Mark was great to work with and very communicative! They arrived early and did the job perfectly."</blockquote>
+          <div class="testi-who">
+            <div class="avatar">L</div>
+            <div>
+              <strong>Lisa L.</strong><br>
+              <span class="review-source">Google Review · 06/12/2025</span>
+            </div>
+          </div>
+        </article>
+        <article class="review-card">
+          <div class="stars">★★★★★</div>
+          <blockquote>"Mark was punctual and did an excellent job cleaning and sanitizing two mattresses and a couch. Very professional and efficient!"</blockquote>
+          <div class="testi-who">
+            <div class="avatar">S</div>
+            <div>
+              <strong>Sally W.</strong><br>
+              <span class="review-source">Yelp Review · 06/03/2025</span>
+            </div>
+          </div>
+        </article>
+        <article class="review-card">
+          <div class="stars">★★★★★</div>
+          <blockquote>"Excellent service provided as promised. I will call again and refer to my friends."</blockquote>
+          <div class="testi-who">
+            <div class="avatar">P</div>
+            <div>
+              <strong>Pavan K.</strong><br>
+              <span class="review-source">Yelp Review · 05/13/2025</span>
+            </div>
+          </div>
+        </article>
+        <article class="review-card">
+          <div class="stars">★★★★★</div>
+          <blockquote>"Quick service! Very personable and helpful!"</blockquote>
+          <div class="testi-who">
+            <div class="avatar">EA</div>
+            <div>
+              <strong>Esteban A.</strong><br>
+              <span class="review-source">Verified Yelp Review · TX</span>
+            </div>
+          </div>
+        </article>
+        <article class="review-card">
+          <div class="stars">★★★★★</div>
+          <blockquote>"Great service - easy to schedule, very responsive, and both my rug and upholstery (dining chairs and bar stools) were back to like new condition. I booked him for another job on the spot."</blockquote>
+          <div class="testi-who">
+            <div class="avatar">SY</div>
+            <div>
+              <strong>Sabina Y.</strong><br>
+              <span class="review-source">Google Review · 06/30/2025</span>
+            </div>
+          </div>
+        </article>
+        <article class="review-card">
+          <div class="stars">★★★★★</div>
+          <blockquote>"The service was awesome.. Mr. G is so friendly and even did extra steam cleaning in..."</blockquote>
+          <div class="testi-who">
+            <div class="avatar">SG</div>
+            <div>
+              <strong>Shiney G.</strong><br>
+              <span class="review-source">Google Review · TX</span>
+            </div>
+          </div>
+        </article>
+        <article class="review-card">
+          <div class="stars">★★★★★</div>
+          <blockquote>"Super fast service. Got a quote and service at my door within an hour. Couldn't beat..."</blockquote>
+          <div class="testi-who">
+            <div class="avatar">J</div>
+            <div>
+              <strong>Joshua</strong><br>
+              <span class="review-source">Google Review · TX</span>
+            </div>
+          </div>
+        </article>
+      </div>
+      <div class="review-nav reveal">
+        <button type="button" id="reviewPrev" aria-label="Scroll reviews left">←</button>
+        <button type="button" id="reviewNext" aria-label="Scroll reviews right">→</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT / SERVICE AREA -->
+  <section id="contact" style="background:var(--aqua-tint);">
+    <div class="wrap">
+      <div class="contact-grid">
+        <div class="reveal">
+          <span class="eyebrow">Service Area</span>
+          <h2>Based in Garland. Ready across the metro.</h2>
+          <p style="color:var(--ink-soft); max-width:46ch;">Execu-Care serves homes and businesses throughout Garland and the surrounding Dallas suburbs. Not sure if you're in range? Call us — we'll tell you straight.</p>
+          <div class="area-tags">
+            <span>DFW</span><span>Garland</span><span>Rowlett</span><span>Sachse</span><span>Mesquite</span>
+            <span>Richardson</span><span>Sunnyvale</span><span>Dallas</span>
+          </div>
+        </div>
+        <div class="info-card reveal">
+          <div class="info-row">
+            <div class="ic"><svg width="18" height="18" viewBox="0 0 24 24" fill="none"><path d="M6.6 10.8c1.4 2.8 3.8 5.1 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.5.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1C10.6 21 3 13.4 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.2.2 2.4.6 3.5.1.4 0 .8-.2 1L6.6 10.8z" fill="currentColor"/></svg></div>
+            <div><div class="t">Call or Text</div><a class="v" href="tel:9726817751">(972) 681-7751</a></div>
+          </div>
+          <div class="info-row">
+            <div class="ic"><svg width="18" height="18" viewBox="0 0 24 24" fill="none"><path d="M3 6h18v12H3z" stroke="currentColor" stroke-width="1.7"/><path d="m3 7 9 6 9-6" stroke="currentColor" stroke-width="1.7"/></svg></div>
+            <div><div class="t">Email</div><a class="v" href="mailto:execucarecompany@yahoo.com">execucarecompany@yahoo.com</a></div>
+          </div>
+          <div class="info-row">
+            <div class="ic"><svg width="18" height="18" viewBox="0 0 24 24" fill="none"><path d="M12 21c4-3.5 7-6.6 7-10.5A7 7 0 0 0 5 10.5C5 14.4 8 17.5 12 21z" stroke="currentColor" stroke-width="1.7"/></svg></div>
+            <div><div class="t">Address</div><div class="v">1209 Shearwater Ln, TX 75043</div></div>
+          </div>
+          <div class="info-row">
+            <div class="ic"><svg width="18" height="18" viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="9" stroke="currentColor" stroke-width="1.7"/><path d="M12 7v5l3.5 2" stroke="currentColor" stroke-width="1.7"/></svg></div>
+            <div><div class="t">Hours</div><div class="v">Open 24 hours, 7 days a week</div></div>
+          </div>
+          <a class="btn btn-primary" style="width:100%; margin-top:22px;" href="tel:9726817751">Call Now for a Free Quote</a>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <div class="brand" style="color:#fff; margin-bottom:14px;">
+          <span class="mark">EC</span><span>Execu-Care</span>
+        </div>
+        <p style="max-width:34ch; font-size:0.9rem;">Family-owned carpet, upholstery, and floor care serving TX and the surrounding metro for over 30 years.</p>
+      </div>
+      <div>
+        <h4>Services</h4>
+        <a href="#services">Carpet Cleaning</a>
+        <a href="#services">Upholstery Cleaning</a>
+        <a href="#services">Floor Stripping &amp; Waxing</a>
+        <a href="#services">Emergency Flood Service</a>
+      </div>
+      <div>
+        <h4>Company</h4>
+        <a href="about.html">About Us</a>
+        <a href="gallery.html">Our Work</a>
+        <a href="#reviews">Reviews</a>
+        <a href="contact.html">Contact</a>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© <span id="year"></span> Execu-Care Carpet Cleaning. All rights reserved.</span>
+      <span>TX · (972) 681-7751</span>
+    </div>
+  </div>
+</footer>
+
+<script>
+  document.getElementById('year').textContent = new Date().getFullYear();
+
+  const header = document.getElementById('site-header');
+  window.addEventListener('scroll', () => {
+    header.classList.toggle('scrolled', window.scrollY > 10);
+  });
+
+  // reveal on scroll
+  const io = new IntersectionObserver((entries) => {
+    entries.forEach(e => { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } });
+  }, { threshold: 0.15 });
+  document.querySelectorAll('.reveal').forEach(el => io.observe(el));
+
+  // mobile menu (simple toggle of nav links as a dropdown)
+  const toggle = document.getElementById('menuToggle');
+  const links = document.querySelector('nav.links');
+  toggle.addEventListener('click', () => {
+    const open = links.style.display === 'flex';
+    links.style.display = open ? 'none' : 'flex';
+    links.style.cssText += open ? '' : 'position:absolute; top:100%; left:0; right:0; background:#fff; flex-direction:column; padding:20px 28px; gap:4px; border-bottom:1px solid var(--line);';
+  });
+
+  const reviewRow = document.getElementById('reviewRow');
+  const reviewPrev = document.getElementById('reviewPrev');
+  const reviewNext = document.getElementById('reviewNext');
+
+  function scrollReviews(direction) {
+    if (!reviewRow) return;
+    const cardWidth = reviewRow.querySelector('.review-card')?.offsetWidth || 320;
+    reviewRow.scrollBy({ left: direction * (cardWidth + 22), behavior: 'smooth' });
+  }
+
+  reviewPrev?.addEventListener('click', () => scrollReviews(-1));
+  reviewNext?.addEventListener('click', () => scrollReviews(1));
+</script>
+</body>
+</html>

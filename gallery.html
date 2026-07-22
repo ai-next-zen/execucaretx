@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Our Work | Execu-Care Carpet Cleaning — TX</title>
+<meta name="description" content="See before-and-after results from Execu-Care Carpet Cleaning — carpet, upholstery, and floor care projects across TX.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Libre+Franklin:wght@400;500;600;700;800;900&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --navy:#0E2A3B; --navy-deep:#0A1F2C; --teal:#12776D; --teal-light:#1A9587;
+    --aqua-tint:#E7F4F0; --amber:#F0A63A; --amber-deep:#D98A1E; --paper:#FCFCFA;
+    --ink:#16242C; --ink-soft:#4C5B63; --line:#DDE6E4; --white:#FFFFFF;
+    --radius:14px; --shadow:0 20px 40px -20px rgba(14,42,59,0.25);
+  }
+  *{box-sizing:border-box;}
+  html{scroll-behavior:smooth;}
+  body{ margin:0; font-family:'Inter',-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif; background:var(--paper); color:var(--ink); line-height:1.6; -webkit-font-smoothing:antialiased; }
+  h1,h2,h3,h4{ font-family:'Libre Franklin',sans-serif; color:var(--navy); margin:0 0 0.5em; line-height:1.08; letter-spacing:-0.01em; }
+  .mono{ font-family:'IBM Plex Mono',monospace; letter-spacing:0.04em; text-transform:uppercase; }
+  img{max-width:100%;display:block;}
+  a{color:inherit;text-decoration:none;}
+  .wrap{max-width:1180px;margin:0 auto;padding:0 28px;}
+  section{padding:96px 0;}
+  @media(max-width:768px){ section{padding:64px 0;} }
+  @media (prefers-reduced-motion: reduce){ *{animation-duration:0.001ms !important; transition-duration:0.001ms !important;} }
+
+  header{ position:sticky; top:0; z-index:100; background:rgba(252,252,250,0.92); backdrop-filter:blur(10px); border-bottom:1px solid transparent; transition:border-color .3s ease, box-shadow .3s ease; }
+  header.scrolled{ border-color:var(--line); box-shadow:0 4px 24px -12px rgba(14,42,59,0.15); }
+  .nav{ display:flex; align-items:center; justify-content:space-between; padding:16px 28px; max-width:1180px; margin:0 auto; }
+  .brand{ display:flex; align-items:center; gap:10px; font-family:'Libre Franklin',sans-serif; font-weight:800; font-size:1.25rem; color:var(--navy); }
+  .brand .mark{ width:38px;height:38px;border-radius:9px; background:linear-gradient(135deg,var(--teal),var(--navy)); display:flex;align-items:center;justify-content:center; color:#fff; font-weight:900; font-size:1.1rem; }
+  .brand small{ display:block; font-family:'IBM Plex Mono',monospace; font-size:0.6rem; font-weight:500; color:var(--ink-soft); letter-spacing:0.08em; text-transform:uppercase; }
+  nav.links{ display:flex; gap:32px; }
+  nav.links a{ font-size:0.94rem; font-weight:600; color:var(--ink-soft); transition:color .2s; }
+  nav.links a:hover{ color:var(--teal); }
+  nav.links a.active{ color:var(--teal); }
+  .nav-cta{ display:flex; align-items:center; gap:16px; }
+  .phone-pill{ display:flex; align-items:center; gap:8px; font-family:'IBM Plex Mono',monospace; font-weight:600; font-size:0.95rem; color:var(--navy); }
+  .btn{ display:inline-flex; align-items:center; justify-content:center; gap:8px; padding:13px 26px; border-radius:999px; font-weight:700; font-size:0.95rem; cursor:pointer; border:2px solid transparent; transition:transform .2s ease, box-shadow .2s ease, background .2s ease; }
+  .btn:hover{ transform:translateY(-2px); }
+  .btn:focus-visible{ outline:3px solid var(--amber); outline-offset:2px; }
+  .btn-primary{ background:var(--teal); color:#fff; box-shadow:0 10px 24px -10px rgba(18,119,109,0.6); }
+  .btn-primary:hover{ background:var(--teal-light); }
+  .btn-ghost{ background:transparent; border-color:var(--navy); color:var(--navy); }
+  .btn-ghost:hover{ background:var(--navy); color:#fff; }
+  .menu-toggle{ display:none; background:none; border:none; cursor:pointer; padding:6px; }
+  .menu-toggle span{ display:block; width:24px; height:2px; background:var(--navy); margin:5px 0; }
+  @media(max-width:900px){ nav.links{ display:none; } .phone-pill{ display:none; } .menu-toggle{ display:block; } }
+
+  .page-hero{ padding:64px 0 20px; }
+  .eyebrow{ display:inline-flex; align-items:center; gap:8px; font-family:'IBM Plex Mono',monospace; font-size:0.72rem; font-weight:600; color:var(--teal); background:var(--aqua-tint); border:1px solid #cdeae3; padding:6px 14px; border-radius:999px; text-transform:uppercase; letter-spacing:0.08em; margin-bottom:22px; }
+  .page-hero h1{ font-size:clamp(2.1rem,4vw,3.2rem); font-weight:900; max-width:24ch; }
+  .page-hero p.lead{ font-size:1.1rem; color:var(--ink-soft); max-width:56ch; margin:20px 0 0; }
+  .breadcrumb{ font-family:'IBM Plex Mono',monospace; font-size:0.78rem; color:var(--ink-soft); margin-bottom:20px; }
+  .breadcrumb a{ color:var(--teal); font-weight:600; }
+
+  /* filter tabs */
+  .filters{ display:flex; gap:10px; flex-wrap:wrap; margin-top:32px; }
+  .filter-btn{ font-family:'IBM Plex Mono',monospace; font-size:0.78rem; text-transform:uppercase; letter-spacing:0.05em; font-weight:600; color:var(--ink-soft); background:#fff; border:1px solid var(--line); padding:9px 18px; border-radius:999px; cursor:pointer; transition:all .2s; }
+  .filter-btn:hover{ border-color:var(--teal); color:var(--teal); }
+  .filter-btn.active{ background:var(--teal); border-color:var(--teal); color:#fff; }
+
+  /* masonry-ish grid */
+  .masonry{ column-count:3; column-gap:18px; }
+  @media(max-width:900px){ .masonry{ column-count:2; } }
+  @media(max-width:560px){ .masonry{ column-count:1; } }
+  .m-item{ break-inside:avoid; margin-bottom:18px; border-radius:16px; overflow:hidden; position:relative; box-shadow:0 10px 30px -18px rgba(14,42,59,0.3); transition:transform .3s ease; }
+  .m-item:hover{ transform:translateY(-4px); }
+  .m-item img{ width:100%; display:block; }
+  .m-tag{ position:absolute; bottom:12px; left:12px; background:rgba(14,42,59,0.82); backdrop-filter:blur(6px); color:#fff; font-family:'IBM Plex Mono',monospace; font-size:0.68rem; text-transform:uppercase; letter-spacing:0.05em; padding:6px 12px; border-radius:999px; }
+
+  /* before/after strip */
+  .ba-grid{ display:grid; grid-template-columns:repeat(2,1fr); gap:24px; }
+  @media(max-width:700px){ .ba-grid{ grid-template-columns:1fr; } }
+  .ba-card{ background:#fff; border:1px solid var(--line); border-radius:var(--radius); overflow:hidden; }
+  .ba-imgs{ display:grid; grid-template-columns:1fr 1fr; }
+  .ba-imgs div{ position:relative; aspect-ratio:1/1; overflow:hidden; }
+  .ba-imgs img{ width:100%; height:100%; object-fit:cover; }
+  .ba-imgs .lbl{ position:absolute; top:10px; left:10px; background:rgba(14,42,59,0.82); color:#fff; font-family:'IBM Plex Mono',monospace; font-size:0.64rem; text-transform:uppercase; letter-spacing:0.05em; padding:4px 10px; border-radius:999px; }
+  .ba-card .cap{ padding:18px 20px; }
+  .ba-card .cap h4{ font-size:0.98rem; margin-bottom:4px; }
+  .ba-card .cap p{ color:var(--ink-soft); font-size:0.86rem; margin:0; }
+
+  .section-head{ max-width:640px; margin-bottom:52px; }
+  .section-head h2{ font-size:clamp(1.9rem,3vw,2.6rem); font-weight:800; }
+  .section-head p{ color:var(--ink-soft); font-size:1.05rem; margin-top:14px; }
+
+  .cta-band{ background:linear-gradient(120deg,var(--amber) 0%, var(--amber-deep) 100%); border-radius:22px; padding:44px 40px; color:var(--navy-deep); display:flex; justify-content:space-between; align-items:center; gap:30px; flex-wrap:wrap; }
+  .cta-band h3{ font-size:1.6rem; margin-bottom:8px; color:var(--navy-deep); }
+  .cta-band p{ margin:0; max-width:46ch; font-weight:500; }
+
+  footer{ background:var(--navy-deep); color:#B9C7CC; padding:56px 0 28px; }
+  .foot-grid{ display:grid; grid-template-columns:1.4fr 1fr 1fr; gap:40px; margin-bottom:40px; }
+  @media(max-width:700px){ .foot-grid{ grid-template-columns:1fr; } }
+  footer h4{ color:#fff; font-size:0.95rem; margin-bottom:14px; }
+  footer a{ color:#B9C7CC; display:block; padding:5px 0; font-size:0.92rem; transition:color .2s; }
+  footer a:hover{ color:var(--amber); }
+  .foot-bottom{ border-top:1px solid rgba(255,255,255,0.1); padding-top:22px; display:flex; justify-content:space-between; flex-wrap:wrap; gap:10px; font-size:0.82rem; }
+
+  .reveal{ opacity:0; transform:translateY(18px); transition:opacity .7s ease, transform .7s ease; }
+  .reveal.in{ opacity:1; transform:none; }
+</style>
+</head>
+<body>
+
+<header id="site-header">
+  <div class="nav">
+    <a href="index.html" class="brand">
+      <span class="mark">EC</span>
+      <span>Execu-Care<small>Carpet &amp; Floor Care · TX</small></span>
+    </a>
+    <nav class="links">
+      <a href="services.html">Services</a>
+      <a href="about.html">About</a>
+      <a href="gallery.html" class="active">Gallery</a>
+      <a href="index.html#reviews">Reviews</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+    <div class="nav-cta">
+      <a class="phone-pill" href="tel:9726817751">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none"><path d="M6.6 10.8c1.4 2.8 3.8 5.1 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.5.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1C10.6 21 3 13.4 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.2.2 2.4.6 3.5.1.4 0 .8-.2 1L6.6 10.8z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg>
+        (972) 681-7751
+      </a>
+      <a class="btn btn-primary" href="tel:9726817751">Get a Free Quote</a>
+    </div>
+    <button class="menu-toggle" aria-label="Open menu" id="menuToggle"><span></span><span></span><span></span></button>
+  </div>
+</header>
+
+<main>
+  <section class="page-hero">
+    <div class="wrap">
+      <div class="breadcrumb"><a href="index.html">Home</a> / Gallery</div>
+      <span class="eyebrow">● Our Work</span>
+      <h1>Real rooms. Real results.</h1>
+      <p class="lead">A look at recent carpet, upholstery, and floor care projects across Garland and the surrounding metro — no stock filters, just clean floors.</p>
+      <div class="filters">
+        <button class="filter-btn active" data-filter="all">All</button>
+        <button class="filter-btn" data-filter="carpet">Carpet</button>
+        <button class="filter-btn" data-filter="upholstery">Upholstery</button>
+        <button class="filter-btn" data-filter="floors">Floors</button>
+      </div>
+    </div>
+  </section>
+
+  <section style="padding-top:24px;">
+    <div class="wrap">
+      <div class="masonry reveal" id="masonry">
+        <div class="m-item" data-cat="carpet"><img src="img/photo-1527515637462-cff94eecc1ac_w900" alt="Bright living room with clean carpet and sofa"><span class="m-tag">Carpet</span></div>
+        <div class="m-item" data-cat="floors"><img src="img/photo-1508921912186-1d1a45ebb3c1_w900" alt="Freshly waxed floor"><span class="m-tag">Floors</span></div>
+        <div class="m-item" data-cat="upholstery"><img src="img/photo-1767180276982-302e613e6865_w900" alt="Clean soft fabric texture close-up"><span class="m-tag">Upholstery</span></div>
+        <div class="m-item" data-cat="carpet"><img src="img/photo-1527515637462-cff94eecc1ac_w900" alt="Freshly cleaned carpet"><span class="m-tag">Carpet</span></div>
+        <div class="m-item" data-cat="carpet"><img src="img/photo-1527515637462-cff94eecc1ac_w900" alt="Technician performing carpet cleaning"><span class="m-tag">Carpet</span></div>
+        <div class="m-item" data-cat="floors"><img src="img/photo-1527515637462-cff94eecc1ac_w900" alt="Worn carpet before restoration"><span class="m-tag">Floors</span></div>
+        <div class="m-item" data-cat="upholstery"><img src="img/photo-1767180276982-302e613e6865_w900" alt="Clean sectional sofa in living room"><span class="m-tag">Upholstery</span></div>
+        <div class="m-item" data-cat="carpet"><img src="img/photo-1527515637462-cff94eecc1ac_w900" alt="Clean carpet flooring detail"><span class="m-tag">Carpet</span></div>
+        <div class="m-item" data-cat="floors"><img src="img/photo-1508921912186-1d1a45ebb3c1_w900" alt="Restored hardwood floor shine"><span class="m-tag">Floors</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section style="background:var(--aqua-tint);">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <span class="eyebrow">Before &amp; After</span>
+        <h2>Side-by-side, so you can see the difference.</h2>
+        <p>A few recent transformations from homes around Garland.</p>
+      </div>
+      <div class="ba-grid reveal">
+        <div class="ba-card">
+          <div class="ba-imgs">
+            <div><span class="lbl">Before</span><img src="img/photo-1527515637462-cff94eecc1ac_w600" alt="Worn carpet before cleaning"></div>
+            <div><span class="lbl">After</span><img src="img/photo-1527515637462-cff94eecc1ac_w600" alt="Clean carpet after service"></div>
+          </div>
+          <div class="cap"><h4>Living Room Carpet Restoration</h4><p>TX — hot-water extraction, high-traffic area</p></div>
+        </div>
+        <div class="ba-card">
+          <div class="ba-imgs">
+            <div><span class="lbl">Before</span><img src="img/photo-1527515637462-cff94eecc1ac_w600" alt="Stained carpet before treatment"></div>
+            <div><span class="lbl">After</span><img src="img/photo-1527515637462-cff94eecc1ac_w600" alt="Bright clean living room after treatment"></div>
+          </div>
+          <div class="cap"><h4>Pet Odor &amp; Stain Removal</h4><p>Rowlett, TX — enzyme treatment, full room</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section style="padding-top:0;">
+    <div class="wrap">
+      <div class="cta-band reveal">
+        <div>
+          <h3>Want results like these?</h3>
+          <p>Call now for a free, honest quote on your space.</p>
+        </div>
+        <a class="btn" style="background:var(--navy-deep); color:#fff;" href="tel:9726817751">Call (972) 681-7751</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <div class="brand" style="color:#fff; margin-bottom:14px;">
+          <span class="mark">EC</span><span>Execu-Care</span>
+        </div>
+        <p style="max-width:34ch; font-size:0.9rem;">Family-owned carpet, upholstery, and floor care serving TX and the surrounding metro for over 30 years.</p>
+      </div>
+      <div>
+        <h4>Services</h4>
+        <a href="services.html#carpet">Carpet Cleaning</a>
+        <a href="services.html#upholstery">Upholstery Cleaning</a>
+        <a href="services.html#floors">Floor Stripping &amp; Waxing</a>
+        <a href="services.html#flood">Emergency Flood Service</a>
+      </div>
+      <div>
+        <h4>Company</h4>
+        <a href="about.html">About Us</a>
+        <a href="gallery.html">Our Work</a>
+        <a href="index.html#reviews">Reviews</a>
+        <a href="contact.html">Contact</a>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© <span id="year"></span> Execu-Care Carpet Cleaning. All rights reserved.</span>
+      <span>TX · (972) 681-7751</span>
+    </div>
+  </div>
+</footer>
+
+<script>
+  document.getElementById('year').textContent = new Date().getFullYear();
+  const header = document.getElementById('site-header');
+  window.addEventListener('scroll', () => { header.classList.toggle('scrolled', window.scrollY > 10); });
+  const io = new IntersectionObserver((entries) => {
+    entries.forEach(e => { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } });
+  }, { threshold: 0.1 });
+  document.querySelectorAll('.reveal').forEach(el => io.observe(el));
+  const toggle = document.getElementById('menuToggle');
+  const links = document.querySelector('nav.links');
+  toggle.addEventListener('click', () => {
+    const open = links.style.display === 'flex';
+    links.style.display = open ? 'none' : 'flex';
+    links.style.cssText += open ? '' : 'position:absolute; top:100%; left:0; right:0; background:#fff; flex-direction:column; padding:20px 28px; gap:4px; border-bottom:1px solid var(--line);';
+  });
+
+  // filter logic
+  const filterBtns = document.querySelectorAll('.filter-btn');
+  const items = document.querySelectorAll('.m-item');
+  filterBtns.forEach(btn => {
+    btn.addEventListener('click', () => {
+      filterBtns.forEach(b => b.classList.remove('active'));
+      btn.classList.add('active');
+      const f = btn.dataset.filter;
+      items.forEach(it => {
+        it.style.display = (f === 'all' || it.dataset.cat === f) ? '' : 'none';
+      });
+    });
+  });
+</script>
+</body>
+</html>
